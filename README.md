@@ -1,7 +1,7 @@
 # Winter
 
-An experiment with LLVM to buiild a simple programming frontend. 
-While the intended syntax is stored in `t.wtx`, only returning a 
+An experiment with LLVM to buiild a simple programming frontend.
+While the intended syntax is stored in `t.wtx`, only returning a
 value from main is implemented.
 
 ### How to use
